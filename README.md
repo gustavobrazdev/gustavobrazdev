@@ -55,6 +55,6 @@ Sinta-se à vontade para entrar em contato comigo através das redes abaixo.*
 
 <div align="center">
 
-✨ Obrigada por visitar meu perfil!
+✨ Obrigado por visitar meu perfil!
 
 </div>
