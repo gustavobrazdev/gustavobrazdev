@@ -12,7 +12,7 @@ ___Construindo soluções inteligentes por trás de cada aplicação___
 
 🎓 *Estudante de Ciência da Computação.*
 
-💻 *Construindo projetos para aprimorar minhas habilidades em desenvolvimento back-end.*
+💻 *Construindo projetos para aprimorar minhas habilidades em desenvolvimento.*
 
 🚀 *Atualmente focado em Java, Python, bancos de dados e desenvolvimento de sistemas.*
 
@@ -38,15 +38,15 @@ Sinta-se à vontade para entrar em contato comigo através das redes abaixo.*
 <div align="center">
 
 <a href="https://www.linkedin.com/in/gustavo-braz-b39031325/">
-<img src="https://img.shields.io/badge/LinkedIn-8b5cf6?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:gustavo.braztechnology@outlook.com">
-<img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-0A66C2?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.instagram.com/gubraz.tech?igsh=MTMxaDVnaDRtd3N6eA%3D%3D&igsi=MTMxaDVnaDRtd3N6eA%3D%3D">
-<img src="https://img.shields.io/badge/Instagram-8b5cf6?style=for-the-badge&logo=instagram&logoColor=white"/>
+<img src="https://img.shields.io/badge/Instagram-0A66C2?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 </div>
